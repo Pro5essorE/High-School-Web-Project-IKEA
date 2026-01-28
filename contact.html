@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles/reset.css" />
+    <title>ikea3008.com/contact</title>
+
+    <!-- Bootstrap + Js & Css go herer -->
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- End Bootstrap -->
+    <!-- Personal css modificationss -->
+    <link rel="stylesheet" href="Styles/contact.css" />
+
+    <!-- JS can go here  -->
+
+</head>
+<body>
+    <div class="row">
+
+        <div class="col-12 col-md-7 col-xl-9">
+            <header>
+                <img id="ikeaLogo" src="Media/ikeaLogo.png" />
+            </header>
+
+            <nav>
+                <div class="btn-group d-block">
+                    <a href="index.html" class="btn mx-auto btnLinks" role="button">Home</a>
+                    <a href="aboutus.html" class="btn mx-auto btnLinks" role="button">About Us</a>
+                    <a href="contact.html" class="btn mx-auto btnLinks selectedLink" role="button">Contact</a>
+                </div>
+            </nav>
+        </div>
+
+        <div class="col-12 col-md-4 col-xl-2 roundedBox" id="welcomeBox">
+            <aside>
+                <b id="welcomeText">Welcome Guest</b>
+            </aside>
+        </div>
+
+        <div class="row">
+            <div class="col-12 col-md-4 roundedBox" id="formInfo">
+                <article>
+                    <b>Contact Us!</b><br /><br />
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+                    <p>Tellus in metus vulputate eu scelerisque felis imperdiet proin.</p>
+                    <p>Neque volutpat ac tincidunt vitae semper quis lectus.</p>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-7 roundedBox" id="formArea">
+                <form name="contactForm" id="contactForm" class="row" novalidate>
+                    <div class="col-12 col-xl-5">
+                        <label for="fNameBox"><b>First Name:</b></label><br />
+                        <input type="text" id="fNameBox" class="roundedBorder" value="" size="15" maxlength="15" required />
+                        <div id="fNameBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-5">
+                        <label for="lNameBox"><b>Last Name:</b></label><br />
+                        <input type="text" id="lNameBox" class="roundedBorder" value="" size="15" maxlength="15" required />
+                        <div id="lNameBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-6">
+                        <label for="emailBox"><b>Email:</b></label><br />
+                        <input type="email" id="emailBox" class="roundedBorder" value="" required />
+                        <div id="emailBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-4">
+                        <label for="zipBox"><b>ZIP:</b></label><br />
+                        <input type="number" id="zipBox" class="roundedBorder" value="" size="10" maxlength="5" required />
+                        <div id="zipBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-5">
+                        <label for="stateBox"><b>State:</b></label><br />
+                        <select id="stateBox" class="roundedBorder" required>
+                            <option></option>
+                            <option>Wisconsin</option>
+                            <option>Idaho</option>
+                            <option>Sweden >:]</option>
+                            <option>Mini-Germany</option>
+                            <option>Ellinois</option>
+                            <option>New Yolk</option>
+                            <option>Can-aida</option>
+                        </select>
+                        <div id="stateBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-6">
+                        <label for="cityBox"><b>City:</b></label><br />
+                        <input type="text" id="cityBox" class="roundedBorder textIn" value="" size="15" maxlength="15" required />
+                        <div id="cityBox-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-7">
+                        <input type="checkbox" id="agreeCheck" />
+                        <label for="agreeCheck"><b>Agree to Terms and Conditions</b></label>
+                        <div id="agreeCheck-err" class=""></div>
+                    </div>
+
+                    <div class="col-12 col-xl-3">
+                        <button id="submitBtn" class="roundedBorder">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12" id="ikeaMsg">
+                <article><b>A World of Infinite Possibilities</b></article>
+                <img id="botIkea" src="Media/ikeaLogo.png" />
+            </div>
+        </div>
+
+        <div id="footerArea" class="row">
+            <div class="col-12">
+                <footer><b>© IKEA Site-3008 1999 - 2024</b></footer>
+            </div>
+        </div>
+        <!-- JS goes here at bottom page -->
+        <script type="text/javascript" src="Scripts/contact.js"></script>
+    </div>
+</body>
+</html>

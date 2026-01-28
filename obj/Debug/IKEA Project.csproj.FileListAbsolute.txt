@@ -1,0 +1,14 @@
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.dll.config
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.dll
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.pdb
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.csproj.AssemblyReference.cache
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.csproj.CoreCompileInputs.cache
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.dll
+C:\Users\20132977\Desktop\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.pdb
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.dll.config
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.dll
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\bin\IKEA Project.pdb
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.csproj.AssemblyReference.cache
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.csproj.CoreCompileInputs.cache
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.dll
+D:\2023-2024\Programming Files\Advance Web\IKEA Project\obj\Debug\IKEA Project.pdb
